@@ -1,0 +1,14 @@
+node_modules
+.env
+*.log
+dist
+build
+.DS_Store
+.cache
+.local
+*.db
+*.sqlite
+*.sqlite3
+coverage
+.vscode
+.idea

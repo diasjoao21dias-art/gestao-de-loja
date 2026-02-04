@@ -4,7 +4,7 @@
   "type": "module",
   "scripts": {
     "dev": "concurrently \"npm run server\" \"npm run client\"",
-    "server": "node server/index.js",
+    "server": "node server/migrate.js && node server/seed.js && node server/index.js",
     "client": "cd client && npm run dev",
     "db:push": "node server/migrate.js",
     "db:migrate": "node server/migrate-incremental.js"

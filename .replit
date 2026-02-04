@@ -1,4 +1,4 @@
-modules = ["python-3.11", "nodejs-20"]
+modules = ["nodejs-20", "web", "python-3.11"]
 [agent]
 expertMode = true
 
@@ -34,10 +34,11 @@ externalPort = 3000
 localPort = 5000
 externalPort = 80
 
-[[ports]]
-localPort = 44485
-externalPort = 3001
-
 [nix]
 channel = "stable-25_05"
 packages = ["cairo", "pango", "libuuid"]
+
+[userenv]
+
+[userenv.shared]
+JWT_SECRET = "8c023f3bcb0b8c070552ee94d8e2c8b24e1ef3853dada4cbe01dac3cf2453240befa51029e0b954ece2e86ca7554e46a7c0d0f30334d3004441722e59a0892f6"
